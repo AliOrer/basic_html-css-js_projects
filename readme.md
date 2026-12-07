@@ -67,21 +67,21 @@ Feel free to fork, explore, and improve! 🚀
 
 <!-- CATALOG:START -->
 
-**Total Projects:** `12` · **Total Files:** `37` · **Total Lines:** `1,466` · **Last Audit:** `07.12.2026 19:06 (TSI)`
+**Total Projects:** `12` · **Total Files:** `37` · **Total Lines:** `1,466` · **Last Audit:** `07.12.2026 19:10 (TSI)`
 
 | Project | Files | Lines | Audit Status |
 | :--- | :--- | :---: | :--- |
-| [**1-to-do_app**](./1-to-do_app/) | 1 HTML · 1 CSS · 1 JS | `114` | ⚠️ No README |
-| [**10-simple-notepad**](./10-simple-notepad/) | 1 HTML · 1 CSS · 1 JS | `169` | ✅ Clean |
-| [**11-basic-calculator**](./11-basic-calculator/) | 1 HTML · 1 CSS · 1 JS | `117` | ✅ Clean |
-| [**12-random-color-generator**](./12-random-color-generator/) | 1 HTML · 1 CSS · 1 JS | `105` | ✅ Clean |
-| [**13-quote-of-the-day**](./13-quote-of-the-day/) | 1 HTML · 1 CSS · 1 JS | `222` | ✅ Clean |
-| [**2-stopwatch**](./2-stopwatch/) | 1 HTML · 1 CSS · 1 JS | `137` | ✅ Clean |
-| [**3-animated-search-bar**](./3-animated-search-bar/) | 1 HTML · 1 CSS · 1 JS | `97` | ⚠️ No README |
-| [**4-age-calculator**](./4-age-calculator/) | 1 HTML · 1 CSS · 1 JS | `120` | ✅ Clean |
-| [**5-anime-pics-generator**](./5-anime-pics-generator/) | 1 HTML · 1 CSS · 1 JS | `120` | ✅ Clean |
-| [**6-dice-roller**](./6-dice-roller/) | 1 HTML · 1 CSS · 1 JS | `60` | ✅ Clean |
-| [**8-digital_clock**](./8-digital_clock/) | 2 HTML · 1 CSS · 1 JS | `111` | ✅ Clean |
-| [**9-to-do-list-2**](./9-to-do-list-2/) | 1 HTML · 1 CSS · 1 JS | `94` | ✅ Clean |
+| [**1- to-do_app**](./1-%20to-do_app/) | 1 HTML · 1 CSS · 1 JS | `114` | ⚠️ No README |
+| [**10- simple-notepad**](./10-%20simple-notepad/) | 1 HTML · 1 CSS · 1 JS | `169` | ✅ Clean |
+| [**11- basic-calculator**](./11-%20basic-calculator/) | 1 HTML · 1 CSS · 1 JS | `117` | ✅ Clean |
+| [**12- random-color-generator**](./12-%20random-color-generator/) | 1 HTML · 1 CSS · 1 JS | `105` | ✅ Clean |
+| [**13- quote-of-the-day**](./13-%20quote-of-the-day/) | 1 HTML · 1 CSS · 1 JS | `222` | ✅ Clean |
+| [**2- stopwatch**](./2-%20stopwatch/) | 1 HTML · 1 CSS · 1 JS | `137` | ✅ Clean |
+| [**3- animated-search-bar**](./3-%20animated-search-bar/) | 1 HTML · 1 CSS · 1 JS | `97` | ⚠️ No README |
+| [**4- age-calculator**](./4-%20age-calculator/) | 1 HTML · 1 CSS · 1 JS | `120` | ✅ Clean |
+| [**5- anime-pics-generator**](./5-%20anime-pics-generator/) | 1 HTML · 1 CSS · 1 JS | `120` | ✅ Clean |
+| [**6- dice-roller**](./6-%20dice-roller/) | 1 HTML · 1 CSS · 1 JS | `60` | ✅ Clean |
+| [**8- digital_clock**](./8-%20digital_clock/) | 2 HTML · 1 CSS · 1 JS | `111` | ✅ Clean |
+| [**9- to-do-list-2**](./9-%20to-do-list-2/) | 1 HTML · 1 CSS · 1 JS | `94` | ✅ Clean |
 
 <!-- CATALOG:END -->
